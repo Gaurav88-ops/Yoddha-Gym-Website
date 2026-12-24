@@ -37,6 +37,7 @@ Yoddha-Gym-Website/
 ├── index.html
 ├── style.css
 ├── script.js
+```
 
 ## 🚀 How to Run the Project
 
@@ -48,15 +49,15 @@ Yoddha-Gym-Website/
 
 ## 📌 Project Sections
 
-| Section | Description |
-|---|---|
-| Home | Introduction to Yoddha Gym |
-| About | Information about the gym |
+| Section  | Description                  |
+| -------- | ---------------------------- |
+| Home     | Introduction to Yoddha Gym   |
+| About    | Information about the gym    |
 | Services | Fitness and workout services |
-| Trainers | Trainer profiles |
-| Gallery | Gym and workout images |
-| Plans | Membership packages |
-| Contact | Contact form and gym details |
+| Trainers | Trainer profiles             |
+| Gallery  | Gym and workout images       |
+| Plans    | Membership packages          |
+| Contact  | Contact form and gym details |
 
 ## 🎯 Project Objective
 
@@ -75,7 +76,7 @@ This project also helped me improve my practical knowledge of frontend web devel
 
 ## 👨‍💻 Developer
 
-**Developed by: Gaurav**
+Developed by: Gaurav
 
 Project Name: Yoddha Gym Website
 
@@ -84,3 +85,4 @@ Technologies: HTML, CSS, JavaScript and Bootstrap 5
 ---
 
 ⭐ If you like this project, don't forget to star the repository!
+
