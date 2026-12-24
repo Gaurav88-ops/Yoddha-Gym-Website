@@ -37,8 +37,6 @@ Yoddha-Gym-Website/
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
-```
 
 ## 🚀 How to Run the Project
 
